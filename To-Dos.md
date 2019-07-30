@@ -3,6 +3,8 @@
 2. Process game events in location
 3. Print output
 
+***
+
 In our case this would be:
 
 Enter Location
@@ -13,6 +15,8 @@ Enter Location
 * Take Action
 * Explore Location
 
+
+***
 
 
 * [ ] Input and Output methods
