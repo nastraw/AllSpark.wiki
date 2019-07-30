@@ -9,10 +9,9 @@ Enter Location
 * Description of Location
 * Event Check (we'll probably need something to check it bigger things are going on - timer counting down, high tide/low tide changing, fire spreading...)
 * Choices Presented to Player
-* [ ] Go to Another Location
-* [ ] [ ] Check if locked / key is in inventory
-* [ ] Take Action
-* [ ] Explore Location
+* Go to Another Location + Check if locked/key is in inventory
+* Take Action
+* Explore Location
 
 
 
